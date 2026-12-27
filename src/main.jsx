@@ -4,11 +4,11 @@ import { ArrowRight, Check, Clock3, Mail, MapPin, Menu, Phone, ShieldCheck, Shop
 import './styles.css'
 
 const COMPANY = {
-  name: 'Dear Basket',
-  legalName: '[LEGAL BUSINESS NAME — TO BE CONFIRMED]',
-  email: '[SUPPORT EMAIL — TO BE CONFIRMED]',
-  phone: '[SUPPORT PHONE — TO BE CONFIRMED]',
-  address: '[REGISTERED BUSINESS ADDRESS — TO BE CONFIRMED]',
+  name: 'DEAR BASKET',
+  legalName: 'DEAR BASKET',
+  email: 'Dearbasket369@gmail.com',
+  phone: '8220991664',
+  address: '3/48 Shanmugavel Hub, Ground Floor, Vallalar Thottam, Vengur, Thiruverumber, Trichy, Tamil Nadu, India',
   serviceAreas: '[DELIVERY CITIES / AREAS — TO BE CONFIRMED]',
 }
 
@@ -33,7 +33,7 @@ function Footer() {
 }
 
 function Page({ eyebrow, title, intro, children }) { return <main><section className="bg-basket-50 px-5 py-16 lg:px-8 lg:py-24"><div className="mx-auto max-w-4xl"><p className="text-sm font-bold uppercase tracking-[0.2em] text-basket-500">{eyebrow}</p><h1 className="mt-3 font-display text-4xl font-bold text-basket-900 sm:text-6xl">{title}</h1><p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">{intro}</p></div></section><section className="bg-white px-5 py-14 lg:px-8 lg:py-20"><div className="mx-auto max-w-4xl space-y-8 text-slate-700">{children}</div></section></main> }
-function Notice() { return <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-900"><strong>Verification required before publishing:</strong> replace all bracketed business details with the official Razorpay/KYC information. Do not submit this page to Razorpay with unverified placeholders.</div> }
+function Notice() { return <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-900"><strong>Final verification needed:</strong> confirm the delivery areas and support hours before submitting this website to Razorpay. Bank account details are intentionally kept private and must be entered only in Razorpay’s secure Dashboard.</div> }
 function Heading({ children }) { return <h2 className="font-display text-2xl font-bold text-basket-900">{children}</h2> }
 function Para({ children }) { return <p className="leading-7">{children}</p> }
 function List({ children }) { return <ul className="list-disc space-y-2 pl-6 leading-7">{children}</ul> }
