@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dear Basket - Sample Invoice</title>
+  <style>
+    body { margin: 0; padding: 32px; background: #f7faf8; color: #17251d; font: 14px Arial, sans-serif; }
+    .invoice { max-width: 760px; margin: auto; padding: 42px; background: white; border: 1px solid #dbe9df; }
+    .top { display: flex; justify-content: space-between; gap: 24px; border-bottom: 2px solid #247d4e; padding-bottom: 24px; }
+    h1 { margin: 0 0 8px; color: #1e633f; font-size: 28px; } h2 { color: #1e633f; font-size: 18px; }
+    .muted { color: #65746b; line-height: 1.6; } .right { text-align: right; }
+    table { width: 100%; margin-top: 28px; border-collapse: collapse; } th, td { padding: 12px 8px; border-bottom: 1px solid #e5eee8; text-align: left; } th:last-child, td:last-child { text-align: right; }
+    .total { margin-top: 24px; margin-left: auto; width: 260px; } .row { display: flex; justify-content: space-between; padding: 6px 0; } .grand { border-top: 2px solid #247d4e; margin-top: 8px; padding-top: 12px; color: #1e633f; font-size: 18px; font-weight: bold; }
+    .note { margin-top: 36px; padding: 14px; background: #fff8e8; color: #7a5b13; line-height: 1.5; }
+    @media print { body { padding: 0; background: white; } .invoice { border: 0; } }
+  </style>
+</head>
+<body><article class="invoice">
+  <div class="top"><div><h1>DEAR BASKET</h1><div class="muted">Fresh milk, groceries and food delivery</div><div class="muted">3/48 Shanmugavel Hub, Ground Floor,<br>Vallalar Thottam, Vengur, Thiruverumber,<br>Trichy, Tamil Nadu, India</div></div><div class="right"><strong>SAMPLE INVOICE</strong><div class="muted">Invoice: DB-SAMPLE-001<br>Date: 27 December 2026<br>Payment: Razorpay / Test Mode</div></div></div>
+  <h2>Bill to</h2><div class="muted">Test Customer<br>Test delivery address<br>Customer support: Dearbasket369@gmail.com</div>
+  <table><thead><tr><th>Item</th><th>Qty</th><th>Unit price</th><th>Total</th></tr></thead><tbody><tr><td>Fresh milk - 1 litre</td><td>2</td><td>₹60.00</td><td>₹120.00</td></tr><tr><td>Grocery essentials</td><td>1</td><td>₹180.00</td><td>₹180.00</td></tr></tbody></table>
+  <div class="total"><div class="row"><span>Subtotal</span><span>₹300.00</span></div><div class="row"><span>Delivery</span><span>₹20.00</span></div><div class="row grand"><span>Total</span><span>₹320.00</span></div></div>
+  <div class="note"><strong>Sample document:</strong> This invoice is prepared for Razorpay website/app verification and is not a tax invoice or proof of a completed sale.</div>
+</article></body></html>
