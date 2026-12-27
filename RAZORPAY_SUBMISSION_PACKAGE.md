@@ -54,12 +54,7 @@ Open it in a browser and use **Print → Save as PDF** if Razorpay requests a PD
 
 Do not publish credentials in this repository or on the website. Provide them only in Razorpay Dashboard if Razorpay asks for a login account.
 
-The existing QA customer test account is:
-
-- Mobile: `7111111111`
-- Password: `1`
-
-Confirm that this account remains valid before sharing it with Razorpay. If the public verification website does not require login, select **No** in the Razorpay website review form.
+The existing QA customer test account is available internally. Do not write its password in this public repository. Confirm that the account remains valid, then provide the mobile number and password only inside the Razorpay Dashboard if Razorpay asks for login access. If the public verification website does not require login, select **No** in the Razorpay website review form.
 
 ## 6. Business/KYC details
 
