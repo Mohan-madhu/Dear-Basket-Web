@@ -23,7 +23,7 @@ function App() {
       <header className="sticky top-0 z-30 border-b border-basket-100/80 bg-cream/90 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
           <a href="#top" className="flex items-center gap-3" aria-label="Dear Basket home">
-            <div className="grid h-11 w-11 place-items-center rounded-2xl bg-basket-600 text-xl shadow-soft">🧺</div>
+            <img src="/dear-basket-logo.jpg" alt="Dear Basket logo" className="h-11 w-11 rounded-2xl object-cover shadow-soft" />
             <div>
               <div className="font-display text-2xl font-bold leading-none text-basket-900">Dear Basket</div>
               <div className="mt-1 text-[10px] font-bold uppercase tracking-[0.22em] text-basket-600">Freshness, delivered</div>
